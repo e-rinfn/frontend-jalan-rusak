@@ -1,0 +1,10 @@
+# assets/uploads/.htaccess
+
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+Order allow,deny
+Allow from all
+</FilesMatch>
+
+# Enable CORS for images
+
+Header always set Access-Control-Allow-Origin "\*"

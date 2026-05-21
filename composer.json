@@ -1,0 +1,29 @@
+{
+    "name": "klasifikasi-daun/php-frontend",
+    "description": "PHP Frontend for Daun Ketapang Classification System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "filp/whoops": "^2.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "KlasifikasiDaun\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "php -r \"copy('includes/config.example.php', 'includes/config.php');\""
+        ]
+    }
+}
